@@ -1,0 +1,21 @@
+blockquote : Represents a long quotation from another source.
+
+emphasize : Emphasizes text, usually rendered as italic.
+
+aria-current="page" : Marks the current page in navigation for screen readers.
+
+aria-label="primary navigation" : Provides a descriptive label for an element for accessibility.
+
+name : Identifies form controls in forms; used to submit data to server.
+
+label (for) : Links a <label> to a specific form control via its id.
+
+caption : Adds a title or description to a table.
+
+scope (row/column) Defines whether a <th> is a row header or column header.
+
+strong : Indicates strong importance. Typically bold.
+
+&amp : Represents the & (ampersand) character in HTML.
+
+pre : Represents preformatted text; preserves spaces, tabs, and line breaks.
